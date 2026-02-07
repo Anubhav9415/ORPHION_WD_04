@@ -43,6 +43,8 @@ This portfolio highlights my technical skills, projects, and achievements.
 ## 📸 Preview
 <img width="1880" height="747" alt="Screenshot 2026-02-07 223055" src="https://github.com/user-attachments/assets/4d1563b3-6cba-4314-a50b-fb051f904247" />
 <img width="1842" height="875" alt="Screenshot 2026-02-07 223125" src="https://github.com/user-attachments/assets/1ecae8f5-a6cc-4937-b4fd-d5f2f733359d" />
+<img width="1875" height="861" alt="Screenshot 2026-02-07 223404" src="https://github.com/user-attachments/assets/23ebb90b-4de7-4f00-9a84-e1988c88e58c" />
+
 
 
 
